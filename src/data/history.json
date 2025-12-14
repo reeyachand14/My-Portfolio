@@ -1,0 +1,38 @@
+[
+  {
+    "role": "Full Stack Developer",
+    "organisation": "E-commerce Website",
+    "startDate": "Jan, 2024",
+    "endDate": "Jun, 2024",
+    "experiences": [
+      "Designed and developed an e-commerce platform",
+      "Implemented product listing, cart, checkout, and user authentication",
+      "Built responsive UI with secure backend APIs"
+    ],
+    "imageSrc": "cursorIcon"
+  },
+  {
+    "role": "Backend Developer",
+    "organisation": "Image Caption Generator",
+    "startDate": "Jul, 2024",
+    "endDate": "Dec, 2024",
+    "experiences": [
+      "Built backend for generating captions using deep learning",
+      "Processed image datasets and integrated model APIs",
+      "Collaborated on testing UI integration"
+    ],
+    "imageSrc": "serverIcon"
+  },
+  {
+    "role": "Full Stack Developer",
+    "organisation": "System Management System (SMS)",
+    "startDate": "Jan, 2025",
+    "endDate": "Present",
+    "experiences": [
+      "Developing a full system management platform",
+      "Working on both frontend and backend functionalities",
+      "Implementing dashboards, CRUD modules, roles & permissions"
+    ],
+    "imageSrc": "uiIcon"
+  }
+]

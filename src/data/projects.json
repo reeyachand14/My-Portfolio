@@ -1,0 +1,20 @@
+[
+  {
+    "title": "E-commerce Website",
+    "imageSrc": "project",
+    "description": "A full-featured e-commerce web application...",
+    "skills": ["Laravel", "PHP", "MySQL", "HTML", "CSS", "JavaScript"]
+  },
+  {
+    "title": "Image Caption Generator",
+    "imageSrc": "project",
+    "description": "A deep learning project that generates captions...",
+    "skills": ["Python", "TensorFlow", "Keras", "Flask", "NumPy"]
+  },
+  {
+    "title": "System Management System (SMS)",
+    "imageSrc": "project",
+    "description": "A full CRUD system...",
+    "skills": ["Laravel", "Blade", "MySQL", "JavaScript", "Bootstrap"]
+  }
+]
